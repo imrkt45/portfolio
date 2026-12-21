@@ -28,21 +28,21 @@ export const profile = {
   role: "Full Stack Developer",
   tagline: "Full Stack Developer | AI & LLM Integration",
   location: "Noida, Uttar Pradesh 201301, India",
-  phone: "+91-8178223608",
+  phone: "+91 81782 23608",
   email: "info.rajtiwari45@gmail.com",
   github: "https://github.com/imrkt45",
   linkedin: "https://www.linkedin.com/in/raj-kumar-tiwari-187441204/",
   leetcode: "https://leetcode.com/u/imrkt45/",
   resume: "/raj-kumar-tiwari-resume.html",
   summary:
-    "Full Stack Developer with 2.5+ years of experience designing and shipping responsive, high-performance web applications using React.js, Next.js, JavaScript, TypeScript, Redux, and Material UI, backed by Node.js, Express.js, and MongoDB. Proven record of turning complex requirements into scalable architecture and measurable performance gains, with intermediate expertise in Data Structures & Algorithms and C++, strong proficiency with MongoDB, and hands-on experience delivering production AI features through RAG, LangChain, and OpenAI integration.",
+    "Full Stack Developer with 2.5+ years of experience designing and shipping responsive, high-performance web applications using React.js, Next.js, TypeScript, Redux, and Material UI, backed by Node.js, Express.js, and MongoDB. Experienced in delivering production AI features through Retrieval-Augmented Generation (RAG), LangChain, and OpenAI integration, and hands-on with Python, FastAPI, Redis, and Docker. Strong foundation in Data Structures & Algorithms and C++, with a track record of turning complex requirements into scalable architecture and measurable performance gains.",
 };
 
 export const stats = [
   { label: "Engineering Experience", value: "2.5+ yrs" },
-  { label: "Faster API Response", value: "~40%" },
-  { label: "Fewer AI Hallucinations", value: "~50%" },
-  { label: "Featured Projects", value: "5" },
+  { label: "Faster API Response", value: "~35%" },
+  { label: "Faster AI Response Processing", value: "~40%" },
+  { label: "Featured Projects", value: "7" },
 ];
 
 export const capabilities = [
@@ -92,11 +92,15 @@ export const skillGroups = [
   },
   {
     title: "Databases",
-    skills: ["MongoDB", "Redis"],
+    skills: ["MongoDB", "Redis", "PostgreSQL"],
   },
   {
     title: "AI & LLM",
     skills: ["RAG", "LangChain", "OpenAI APIs", "FAISS Vector Database"],
+  },
+  {
+    title: "AI Tools",
+    skills: ["Claude Code", "Codex", "Cursor", "Copilot"],
   },
   {
     title: "Cloud & DevOps",
@@ -116,24 +120,30 @@ export const skillGroups = [
 
 export const experience: ExperienceItem[] = [
   {
+    company: "Block Gemini",
+    role: "Full Stack Developer",
+    period: "Jun 2026 - Jul 2026",
+    location: "Noida, India",
+    points: [
+      "Worked as a Full Stack Developer on a conversational AI platform that let users control their live website through natural-language chat — adding, removing, and editing pages, applying templates, and updating content without touching code.",
+      "Built it as a single source of truth, so every change made in the chat interface reflected directly on the user's live site, contributing across both the frontend interface and backend services.",
+    ],
+  },
+  {
     company: "Sense & Respond Software LLC",
     role: "Software Engineer",
     period: "Jan 2024 - Apr 2026",
     location: "Noida, India",
     metrics: [
-      { value: "~30%", label: "faster page load" },
-      { value: "~40%", label: "faster API response" },
-      { value: "~50%", label: "fewer AI hallucinations" },
+      { value: "~35%", label: "faster API response" },
+      { value: "~40%", label: "faster AI response processing" },
     ],
     points: [
-      "Built responsive, high-performance user interfaces with React.js, Redux, TypeScript, JavaScript, and Material UI, prioritizing scalability, accessibility, and a consistent user experience across modules.",
-      "Integrated REST APIs with Redux for centralized state management, streamlining data flow across the application and reducing redundant network calls.",
-      "Implemented Web Workers to offload computationally intensive tasks, improving UI responsiveness and reducing page load time by ~30% by preventing main-thread blocking.",
-      "Introduced Redis caching for frequently accessed data, cutting database queries and improving API response time by ~40% while improving overall application scalability.",
-      "Built a Retrieval-Augmented Generation (RAG) pipeline with LangChain and OpenAI that grounded model responses in retrieved contextual documents, reducing AI hallucinations by ~50%.",
-      "Developed and integrated OpenAI-powered LLM APIs into full-stack applications, enabling intelligent features such as real-time responses and enhanced user interaction.",
-      "Developed server-side logic and REST APIs using Node.js and Express.js with MongoDB integration, supporting end-to-end feature delivery from database to interface.",
-      "Collaborated with product managers, designers, and backend engineers in an Agile environment; participated in code reviews and improved maintainability through reusable, component-based architecture.",
+      "Built responsive, scalable user interfaces with React.js, Redux, TypeScript, and Material UI, integrating REST APIs with centralized Redux state management to streamline data flow across modules.",
+      "Implemented Web Workers to offload computationally intensive tasks, improving UI responsiveness by preventing main-thread blocking.",
+      "Introduced Redis caching for frequently accessed data, cutting database queries and improving API response time by ~35% while improving overall scalability.",
+      "Built a Retrieval-Augmented Generation (RAG) pipeline with LangChain and OpenAI that grounded responses in retrieved contextual documents, improving answer relevance and reducing hallucinations, while cutting response processing time by ~40% by retrieving only relevant chunks instead of processing full documents.",
+      "Developed server-side logic and REST APIs with Node.js, Express.js, and MongoDB, and integrated OpenAI-powered LLM APIs to deliver intelligent, real-time features end to end.",
     ],
   },
   {
@@ -142,13 +152,47 @@ export const experience: ExperienceItem[] = [
     period: "Sep 2023 - Dec 2023",
     location: "Noida, India",
     points: [
-      "Built reusable UI components using React.js, TypeScript, JavaScript, Redux, and Material UI, contributing to a scalable and consistent frontend architecture.",
-      "Gained practical exposure to backend fundamentals including API handling, data flow, and frontend-backend integration, strengthening full-stack development capability.",
+      "Built reusable UI components using React.js, TypeScript, Redux, and Material UI, contributing to a scalable and consistent frontend architecture.",
+      "Gained practical exposure to backend fundamentals including API handling, data flow, and frontend-backend integration.",
     ],
   },
 ];
 
 export const projects: Project[] = [
+  {
+    title: "Sniffer — Defect & Ticket Tracking Platform",
+    category: "fullstack",
+    summary:
+      "Jira-style defect and ticket tracking platform with a drag-and-drop Kanban board, real-time dashboards, and third-party integrations.",
+    stack: [
+      "React.js",
+      "TypeScript",
+      "Redux",
+      "Node.js",
+      "MongoDB",
+    ],
+    highlights: [
+      "Worked as a Full Stack Developer on a Jira-style defect and ticket tracking platform, with a drag-and-drop Kanban board (Backlog, Todo, In Progress, Blocked, Done), configurable grouping, filters, tags, and real-time dashboards for tracking task flow and activity.",
+      "Built a multi-workspace, multi-project structure with role-based member management (Owner, Team Lead), user invitations, and Root Cause Analysis (RCA) configuration, and implemented third-party integrations (Jira, Slack, Teams).",
+    ],
+  },
+  {
+    title: "AllThingsAPI — API Lifecycle Management Platform",
+    category: "fullstack",
+    summary:
+      "API lifecycle management platform, similar to Postman, for API development, testing, documentation, and governance.",
+    stack: [
+      "React.js",
+      "TypeScript",
+      "Redux",
+      "Node.js",
+      "MongoDB",
+    ],
+    highlights: [
+      "Worked as a Full Stack Developer on AllThingsAPI, an API lifecycle management platform (similar to Postman) for API development, testing, and management — with API request execution, automated testing, mock servers, API documentation, version control, and governance.",
+      "Supported team collaboration, Jira integration, and AI-powered capabilities to improve developer productivity.",
+    ],
+  },
   {
     title: "AI Agent with Retrieval-Augmented Generation (RAG)",
     category: "ai",
@@ -162,13 +206,11 @@ export const projects: Project[] = [
       "ChatOllama",
       "Llama 3.1",
       "Wikipedia API",
-      "Arxiv API",
+      "arXiv API",
     ],
     highlights: [
-      "Built a RAG pipeline that loads web-based documents, splits text into chunks, generates embeddings, and stores them in a FAISS vector database for efficient semantic retrieval.",
-      "Integrated external knowledge sources including the Wikipedia and arXiv APIs to broaden topical coverage.",
-      "Created a custom retriever tool and enabled dynamic tool selection through a tool-calling agent architecture, with ChatOllama (Llama 3.1) as the core model.",
-      "Implemented an Agent Executor to process user queries and fetch relevant information from multiple sources in real time.",
+      "Built an intelligent AI agent with LangChain and a RAG pipeline that loads web documents, chunks text, generates embeddings, and stores them in a FAISS vector database for semantic retrieval.",
+      "Integrated external knowledge sources (Wikipedia, arXiv APIs) and built a custom retriever with dynamic tool selection via a tool-calling agent (ChatOllama / Llama 3.1).",
     ],
     href: "https://github.com/imrkt45/AI_agent",
   },
@@ -183,13 +225,13 @@ export const projects: Project[] = [
       "Material UI",
       "Redux",
       "Node.js",
+      "MongoDB",
       "OpenAI",
-      "Screenshot Uploads",
     ],
     highlights: [
-      "Designed, developed, and deployed a full-stack review management platform consisting of a user portal and an admin portal, covering both frontend and backend implementation.",
-      "User Portal: built with React.js, TypeScript, Material UI, and Redux, letting users generate reviews with OpenAI, submit them, and upload screenshots as proof of submission.",
-      "Admin Portal: built an administrative dashboard to moderate submissions, verify uploaded screenshots, and approve or reject reviews.",
+      "Designed, built, and deployed a full stack review management platform with separate user and admin portals, covering both frontend and backend.",
+      "User portal (React.js, TypeScript, Material UI, Redux) lets users generate reviews with OpenAI, submit them, and upload screenshots as proof.",
+      "Admin dashboard to moderate submissions, verify uploaded screenshots, and approve or reject reviews.",
     ],
   },
   {
@@ -240,7 +282,7 @@ export const projects: Project[] = [
 ];
 
 export const education = {
-  degree: "B.Tech in Computer Science and Engineering (AI & ML)",
+  degree: "B.Tech in Computer Science & Engineering (AI & ML)",
   school: "Galgotias University, Greater Noida, Uttar Pradesh, India",
   period: "2020 - 2024",
 };
